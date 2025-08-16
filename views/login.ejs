@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login</title>
+    <style>
+      .bh{
+        height:350px;
+        width:300px;
+        margin:auto;
+        border-radius:20px;
+        margin-top:120px;
+        display:flex;
+        flex-direction:column;
+        background:linear-gradient(rgb(136, 217, 5),rgb(226, 214, 214));
+        
+        
+
+      }
+      h1{
+  
+        font-weight:bold;
+        text-align: center;
+      }
+      .nm{
+        display:flex;
+        flex-direction:column;
+        justify-content:space-around;
+      }
+      button{
+        margin-left:80px;
+        height:36px;
+        width:136px;
+        color:blue;
+        border-radius:6px;
+        
+
+        
+      }
+      .p{
+        margin-left:10px;
+        font-size:20px;
+        font-weight:bold;
+
+      }
+      input{
+        margin-left:10px;
+        margin-right:10px;
+      }
+      body{
+        background-image:url("https://res.cloudinary.com/dqp2fhyp4/image/upload/v1750095225/cld-sample-2.jpg");
+        background-size:cover;
+        max-height:800px;
+        width:100vw;
+
+      }
+    </style>
+</head>
+
+<body>
+  <div class="bh">
+    <h1>User Login</h1>
+    <form action="/user-login" method="POST" class="nm">
+         <label for="" class="p">Email</label>   
+        <input type="email" name="email"><br/>
+        <label for="" class="p">Password</label>
+        <input type="" name="password"><br/>
+      <a href="index.html"><button type="submit">Submit</button></a>
+    </form>
+    </div>
+</body>
+
+</html>
